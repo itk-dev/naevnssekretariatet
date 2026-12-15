@@ -10,6 +10,9 @@ about writing changes to this log.
 
 ## [Unreleased]
 
+* [PR-425](https://github.com/itk-dev/naevnssekretariatet/pull/425)
+  Removed document files _after_ document has been removed
+
 ## [1.13.1] - 2026-10-27
 
 * [PR-424](https://github.com/itk-dev/naevnssekretariatet/pull/424)

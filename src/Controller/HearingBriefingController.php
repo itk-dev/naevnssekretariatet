@@ -187,10 +187,7 @@ class HearingBriefingController extends AbstractController
             $this->entityManager->remove($relation);
             $this->entityManager->flush();
         }
-
-        // Remove file
-        $this->documentUploader->deleteDocumentFile($document);
-
+        
         $this->entityManager->remove($document);
     }
 
