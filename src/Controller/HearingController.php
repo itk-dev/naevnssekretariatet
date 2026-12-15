@@ -643,8 +643,6 @@ class HearingController extends AbstractController
             $this->entityManager->flush();
         }
 
-        // Remove file and document
-        $this->documentUploader->deleteDocumentFile($document);
         $this->entityManager->remove($document);
     }
 
