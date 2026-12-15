@@ -10,6 +10,8 @@ about writing changes to this log.
 
 ## [Unreleased]
 
+## [1.13.2] - 2026-12-15
+
 * [PR-425](https://github.com/itk-dev/naevnssekretariatet/pull/425)
   Removed document files _after_ document has been removed
 
@@ -422,7 +424,8 @@ Fixed error in unescaped characters in filename
 * [TVIST1-604](https://jira.itkdev.dk/browse/TVIST1-604):
   Resolved issue regarding time formats.
 
-[Unreleased]: https://github.com/itk-dev/naevnssekretariatet/compare/1.13.1...HEAD
+[Unreleased]: https://github.com/itk-dev/naevnssekretariatet/compare/1.13.2...HEAD
+[1.13.2]: https://github.com/itk-dev/naevnssekretariatet/compare/1.13.1...1.13.2
 [1.13.1]: https://github.com/itk-dev/naevnssekretariatet/compare/1.13.0...1.13.1
 [1.13.0]: https://github.com/itk-dev/naevnssekretariatet/compare/1.12.0...1.13.0
 [1.12.0]: https://github.com/itk-dev/naevnssekretariatet/compare/1.11.0...1.12.0
