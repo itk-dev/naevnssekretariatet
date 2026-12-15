@@ -272,7 +272,6 @@ class CaseManager implements LoggerAwareInterface
 
             // Check if the document was only related to this case and remove it if so.
             if ($document->getCaseDocumentRelations()->isEmpty()) {
-                $this->documentUploader->deleteDocumentFile($document);
                 $this->entityManager->remove($document);
             }
         }
